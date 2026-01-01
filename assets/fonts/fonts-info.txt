@@ -1,0 +1,6 @@
+Fonts used via Google Fonts CDN:
+- Poppins
+- Inter
+- Fira Code
+
+All are free for commercial use and commonly accepted for ThemeForest projects.
